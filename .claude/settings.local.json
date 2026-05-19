@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($userPath = $env:USERPROFILE; [System.IO.Directory]::GetDirectories\\(\"$userPath\\\\Desktop\"\\))",
+      "PowerShell($env:USERPROFILE)",
+      "Bash(npm show *)",
+      "Bash(npx create-next-app@15.3.9 . --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@15.3.9 _tmp --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(npx create-next-app@15.3.9 tmp-scaffold --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --yes)",
+      "Bash(Get-ChildItem -Path \"c:\\\\ai-meeting-to-task-assistant\\\\tmp-scaffold\" -Force)",
+      "Bash(Select-Object Name)",
+      "Bash(mv tmp-scaffold/.gitignore .)",
+      "Bash(mv tmp-scaffold/README.md .)",
+      "Bash(mv tmp-scaffold/app .)",
+      "Bash(mv tmp-scaffold/eslint.config.mjs .)",
+      "Bash(mv tmp-scaffold/next-env.d.ts .)",
+      "Bash(mv \"c:/ai-meeting-to-task-assistant/tmp-scaffold/node_modules\" \"c:/ai-meeting-to-task-assistant/node_modules\" && echo \"node_modules moved\")",
+      "Bash(rm -rf \"c:/ai-meeting-to-task-assistant/tmp-scaffold\" && ls \"c:/ai-meeting-to-task-assistant/\")",
+      "Bash(npm install *)",
+      "Bash(npm audit *)",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(v['name'], v['severity'], v['via'][0] if isinstance\\(v['via'][0],str\\) else v['via'][0].get\\('title',''\\)\\) for v in d.get\\('vulnerabilities',{}\\).values\\(\\)]\")"
+    ],
+    "additionalDirectories": [
+      "c:\\ai-meeting-to-task-assistant\\tmp-scaffold\\node_modules",
+      "c:\\ai-meeting-to-task-assistant\\tmp-scaffold"
+    ]
+  }
+}
